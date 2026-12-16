@@ -1,6 +1,6 @@
 # EvoREP: Evolving Reliable Ensemble of Proxies for Zero-Shot Neural Architecture Search
 J. Huang, B. Xue, Y. Sun, M. Zhang, and G. G. Yen, “EvoREP: Evolving Reliable Ensemble of Proxies for Zero-Shot Neural Architecture Search,” 
-IEEE Transactions on Evolutionary Computation (Early Access), pp. 1–15, 2025. DOI: 10.1109/TEVC.2025.3646736
+IEEE Transactions on Evolutionary Computation, vol. 30, no. 6, pp. 2377-2391, 2026. DOI: 10.1109/TEVC.2025.3646736
 
 📑 [Read the Paper](https://ieeexplore.ieee.org/abstract/document/11310796/)
 
@@ -24,9 +24,9 @@ If you use this code in your research, please cite the following paper:
   author={Huang, Junhao and Xue, Bing and Sun, Yanan and Zhang, Mengjie and Yen, Gary G.},
   journal={IEEE Transactions on Evolutionary Computation}, 
   title={EvoREP: Evolving Reliable Ensemble of Proxies for Zero-Shot Neural Architecture Search}, 
-  year={2025},
-  volume={},
-  number={},
-  pages={1-15},
+  year={2026},
+  volume={30},
+  number={6},
+  pages={2377-2391},
   doi={10.1109/TEVC.2025.3646736}}
 ```
